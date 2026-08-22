@@ -1,22 +1,17 @@
 [English](README.en.md) | 中文
 
-# 你好，我是 wujue 👋
+# Hi，我是 wujue 👋
 
-计算机科学与技术学生，关注 **AI 应用、Agent 工具、RAG/OCR 与测试工程**。
+互联网行业求职者，关注 **AI 应用开发、全栈应用开发、测试工程**  等领域，对 **Agent 工具、SKILL、MCP、Harness** 等有所涉猎。
 
-> 构建可运行、可解释、可核验的 AI 工具。
+> 开发各种工具或插件，搭建可运行、可解释、可核验的 Agent 工作流。
 
 ## 我在做什么
 
-- **AI 应用**：论文、PDF、简历、知识工作流与 Agent
-- **Agent & Developer Tools**：Skill、CLI、OCR、媒体处理与自动化
+- **AI 应用**：论文检索与问答Agent、简历撰写Agent，知识库与记忆管理等
+- **Agent & Developer Tools**：Skill、MCP、OCR
 - **Engineering Quality**：测试、验证、CI、可观测性与安全边界
 
-## 我如何工作
-
-1. **先确认事实**：区分输入、现状和可公开证据。
-2. **再组织系统**：把问题拆成可以运行、可以回看的工作流。
-3. **最后说明边界**：把测试、限制和下一步一起交付。
 
 ## 精选项目
 
@@ -49,5 +44,5 @@
 - 联系方式：请通过 GitHub Profile 联系
 
 ## Research / Academic
-
+- 计算机科学与技术专业
 - [MSE-Adapter-Expend](https://github.com/Dithob/MSE-Adapter-Expend) — forked from [AZYoung233/MSE-Adapter](https://github.com/AZYoung233/MSE-Adapter)。请以仓库中的贡献说明和原始项目为准，不将 fork 代码直接表述为原创实现。
